@@ -1,2 +1,2 @@
 Juan Sebastian Toscano Prieto
-Lo que aprendi hoy ha sido como crear un repositorio en github, pasar los proyectos a visual studio code y ahora a trabajar en colaboracion usendo github
+Lo que aprendi hoy ha sido como crear un repositorio en github, pasar los proyectos a visual studio code y ahora a trabajar en colaboracion usendo github.jkjkjkjk
