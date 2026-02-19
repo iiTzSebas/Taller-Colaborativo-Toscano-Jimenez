@@ -1,2 +1,5 @@
-Juan Sebastian Toscano Prieto
+Juan Sebastian Toscano Prieto:
 Lo que aprendi hoy ha sido como crear un repositorio en github, pasar los proyectos a visual studio code y ahora a trabajar en colaboracion usendo github.jkjkjkjk
+
+Juan Pablo David Jimenez Sosa:
+Lo que aprendi el dia de hoy, fue como utilizar el github, y todos los modos como subir el repositorio en github jsjsjsjsj
